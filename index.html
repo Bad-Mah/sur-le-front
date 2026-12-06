@@ -196,83 +196,83 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.
 
 /* Chaque paquet : e = enfants, a = ados, d = adultes (mots séparés par |) */
 const DECKS=[
-{id:'animaux',n:'Animaux',c:'#2fbf71',d:'#0f5c33',i:'<circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M12 11c-4 0-6 5-4 7s6 2 8 0-0-7-4-7z"/>',
+{id:'animaux',n:'Animaux',c:'#2fbf71',dc:'#0f5c33',i:'<circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M12 11c-4 0-6 5-4 7s6 2 8 0-0-7-4-7z"/>',
 e:"Girafe|Pingouin|Kangourou|Hérisson|Koala|Dauphin|Abeille|Escargot|Zèbre|Panda|Perroquet|Tortue|Écureuil|Lapin|Coq|Vache|Cochon|Chien|Chat|Lion|Éléphant|Singe",
 a:"Pieuvre|Caméléon|Flamant rose|Crocodile|Paresseux|Chauve-souris|Hibou|Gorille|Requin|Lama|Hippopotame|Méduse|Castor|Raton laveur|Autruche|Fourmi",
 d:"Ornithorynque|Tatou|Narval|Axolotl|Pangolin|Okapi|Suricate|Mante religieuse|Hippocampe|Capybara|Tapir|Manchot empereur|Paon|Chameau"},
-{id:'dessins',n:'Dessins animés',c:'#ff6fb5',d:'#8f1a5a',i:'<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="9" cy="11" r="1.5"/><circle cx="15" cy="11" r="1.5"/>',
+{id:'dessins',n:'Dessins animés',c:'#ff6fb5',dc:'#8f1a5a',i:'<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="9" cy="11" r="1.5"/><circle cx="15" cy="11" r="1.5"/>',
 e:"Mickey|Peppa Pig|Bob l’éponge|Pat’ Patrouille|Les Schtroumpfs|Astérix|Tintin|Spider-Man|La Reine des neiges|Le Roi lion|Toy Story|Les Minions|Shrek|Cars|Garfield|Scooby-Doo|Oui-Oui|Trotro|Pikachu|Bluey|Simba|Nemo",
 a:"Naruto|One Piece|Dragon Ball|Les Simpson|Les Indestructibles|Vaiana|Encanto|Kung Fu Panda|Wall-E|Miraculous|Pokémon|Lilo et Stitch|Raiponce|Zootopie|Vice-versa|Coco",
 d:"Goldorak|Candy|Les Mystérieuses Cités d’or|Il était une fois… la vie|Inspecteur Gadget|Albator|Capitaine Flam|Les Barbapapa|Casimir|Les Chevaliers du Zodiaque|Bip Bip et Coyote|Popeye|Les Fous du volant|Satanas et Diabolo"},
-{id:'series',n:'Séries',c:'#e11d48',d:'#6b0f24',i:'<rect x="2" y="6" width="20" height="13" rx="2"/><path d="M8 2l4 4 4-4"/>',
+{id:'series',n:'Séries',c:'#e11d48',dc:'#6b0f24',i:'<rect x="2" y="6" width="20" height="13" rx="2"/><path d="M8 2l4 4 4-4"/>',
 e:"",
 a:"Stranger Things|Mercredi|Lupin|Squid Game|La Casa de Papel|Friends|The Walking Dead|Game of Thrones|Riverdale|Emily in Paris|Sex Education|La Chronique des Bridgerton|The Office|Le Jeu de la dame|Les Simpson|Un gars, une fille",
 d:"Breaking Bad|Kaamelott|Plus belle la vie|Dix pour cent|Le Bureau des légendes|Les Soprano|Dr House|Urgences|Columbo|Mad Men|The Crown|Desperate Housewives|Grey’s Anatomy|Prison Break|Lost|Dallas|Hélène et les garçons|Fais pas ci, fais pas ça|Scènes de ménages|Camping Paradis|Derrick|Engrenages|Navarro|Joséphine, ange gardien"},
-{id:'films',n:'Films',c:'#f97316',d:'#7c2d12',i:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+{id:'films',n:'Films',c:'#f97316',dc:'#7c2d12',i:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>',
 e:"Le Roi lion|Harry Potter|Star Wars|E.T.|Le Livre de la jungle|Les Aristochats|Jurassic Park|Mary Poppins|Le Petit Prince|Paddington|Aladdin|Les 101 Dalmatiens|Moi, moche et méchant|Là-haut",
 a:"Titanic|Avatar|Avengers|Les Visiteurs|Intouchables|Bienvenue chez les Ch’tis|Le Seigneur des anneaux|Pirates des Caraïbes|Retour vers le futur|Jumanji|Barbie|Top Gun|Astérix et Obélix : Mission Cléopâtre|Fast and Furious|Hunger Games|Spider-Man",
 d:"Le Parrain|Pulp Fiction|Le Fabuleux Destin d’Amélie Poulain|La Grande Vadrouille|Le Dîner de cons|Les Bronzés|OSS 117|Le Silence des agneaux|Les Tontons flingueurs|La Haine|Inception|Forrest Gump|Rocky|Les Dents de la mer|La Cité de la peur|Le Père Noël est une ordure|Grease|Dirty Dancing"},
-{id:'musique',n:'Musique',c:'#a855f7',d:'#4c1d95',i:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+{id:'musique',n:'Musique',c:'#a855f7',dc:'#4c1d95',i:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
 e:"Guitare|Batterie|Piano|Violon|Trompette|Micro|Chorale|Flûte|Tambour|Xylophone|Chef d’orchestre|Frère Jacques|Au clair de la lune|Karaoké|Accordéon",
 a:"Michael Jackson|Beyoncé|Stromae|Angèle|Aya Nakamura|Taylor Swift|Daft Punk|Ed Sheeran|Rihanna|Jul|Indila|Vianney|Orelsan|Céline Dion|Elvis Presley|Les Beatles|Madonna|Bruno Mars|Air guitar|Concert",
 d:"Johnny Hallyday|Édith Piaf|Jacques Brel|Serge Gainsbourg|Queen|ABBA|Claude François|Mylène Farmer|Charles Aznavour|Dalida|Téléphone|AC/DC|Bob Marley|Jean-Jacques Goldman|Francis Cabrel|David Bowie|Les Rolling Stones|Michel Sardou|Vinyle|Disco"},
-{id:'perso',n:'Personnages',c:'#eab308',d:'#713f12',i:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/><path d="M8 4l1-2h6l1 2"/>',
+{id:'perso',n:'Personnages',c:'#eab308',dc:'#713f12',i:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/><path d="M8 4l1-2h6l1 2"/>',
 e:"Père Noël|Pinocchio|Cendrillon|Blanche-Neige|Le Petit Chaperon rouge|Superman|Batman|Napoléon|Une sorcière|Un pirate|Un chevalier|Le Petit Poucet|Un fantôme|Une fée|Un dragon|Le Grand Méchant Loup",
 a:"Jeanne d’Arc|Cléopâtre|Albert Einstein|Mozart|Léonard de Vinci|Christophe Colomb|Marie Curie|Charlie Chaplin|Sherlock Holmes|Dracula|Zorro|Robin des Bois|Le Petit Prince|Frankenstein|Un vampire|Toutânkhamon",
 d:"Louis XIV|Charles de Gaulle|Victor Hugo|Molière|Marilyn Monroe|Gandhi|Nelson Mandela|Picasso|Freud|Neil Armstrong|Coco Chanel|Jules César|Don Quichotte|Cyrano de Bergerac|Arsène Lupin|Marie-Antoinette|Vercingétorix|Mona Lisa"},
-{id:'stars',n:'Stars & sportifs',c:'#06b6d4',d:'#155e75',i:'<path d="M12 2.8l2.7 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.7 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/>',
+{id:'stars',n:'Stars & sportifs',c:'#06b6d4',dc:'#155e75',i:'<path d="M12 2.8l2.7 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.7 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/>',
 e:"Kylian Mbappé|Zinédine Zidane|Teddy Riner|Antoine Griezmann|Lionel Messi|Cristiano Ronaldo|Usain Bolt|Léon Marchand|Thomas Pesquet",
 a:"Léon Marchand|Squeezie|Omar Sy|Thomas Pesquet|Serena Williams|Tony Parker|Victor Wembanyama|Rafael Nadal|Michael Jordan|Simone Biles|Jamel Debbouze|Kev Adams",
 d:"Jean Dujardin|Marion Cotillard|Sophie Marceau|Louis de Funès|Coluche|Thierry Henry|Michel Platini|Yannick Noah|Jean-Paul Belmondo|Muhammad Ali|Roger Federer|Florent Manaudou|Charlie Chaplin|Fabien Barthez"},
-{id:'jeux',n:'Jeux vidéo',c:'#22c55e',d:'#14532d',i:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/>',
+{id:'jeux',n:'Jeux vidéo',c:'#22c55e',dc:'#14532d',i:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/>',
 e:"Mario|Minecraft|Pac-Man|Tetris|Sonic|Zelda|Pokémon|Animal Crossing|Mario Kart|Kirby|Just Dance",
 a:"Fortnite|Roblox|Among Us|Call of Duty|EA Sports FC|GTA|League of Legends|Rocket League|Clash Royale|Candy Crush|Brawl Stars|Overwatch|Valorant|Fall Guys",
 d:"Space Invaders|Street Fighter|Tomb Raider|Rayman|Les Sims|World of Warcraft|Donkey Kong|Prince of Persia|Doom|Lemmings|Final Fantasy|Resident Evil|Pong|Age of Empires"},
-{id:'expr',n:'Expressions',c:'#14b8a6',d:'#134e4a',i:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+{id:'expr',n:'Expressions',c:'#14b8a6',dc:'#134e4a',i:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
 e:"Avoir une faim de loup|Être rouge comme une tomate|Dormir comme un loir|Rire aux éclats|Être malin comme un singe|Être têtu comme une mule|Avoir des fourmis dans les jambes|Être muet comme une carpe",
 a:"Avoir le cafard|Poser un lapin|Tomber dans les pommes|Avoir un chat dans la gorge|Coûter les yeux de la tête|Mettre les pieds dans le plat|Il pleut des cordes|Avoir la tête dans les nuages|Donner sa langue au chat|Avoir la chair de poule|Prendre la mouche",
 d:"Avoir du pain sur la planche|Raconter des salades|Tirer les vers du nez|Se mettre sur son trente-et-un|Prendre ses jambes à son cou|Avoir un poil dans la main|Faire la grasse matinée|Casser sa pipe|Mettre la charrue avant les bœufs|Avoir le melon|Poser ses valises|Tourner autour du pot|Courir sur le haricot"},
-{id:'metiers',n:'Métiers',c:'#4f7bff',d:'#1f2f8f',i:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/>',
+{id:'metiers',n:'Métiers',c:'#4f7bff',dc:'#1f2f8f',i:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/>',
 e:"Pompier|Boulanger|Dentiste|Astronaute|Policier|Facteur|Magicien|Clown|Professeur|Vétérinaire|Jardinier|Pilote d’avion|Coiffeur|Infirmier|Agriculteur",
 a:"Plombier|Chirurgien|Chef cuisinier|Journaliste|Architecte|Électricien|Juge|Photographe|Détective|Maître-nageur|Arbitre|DJ|Archéologue|Youtubeur|Serveur|Chauffeur de taxi",
 d:"Notaire|Huissier|Sommelier|Expert-comptable|Anesthésiste|Œnologue|Ébéniste|Couvreur|Contrôleur aérien|Croupier|Diplomate|Démineur|Agent immobilier|Syndic de copropriété"},
-{id:'objets',n:'Objets',c:'#ff8a2a',d:'#8f3a05',i:'<path d="M12 3a6 6 0 0 1 4 10.5V16H8v-2.5A6 6 0 0 1 12 3zM9 19h6M10 21h4"/>',
+{id:'objets',n:'Objets',c:'#ff8a2a',dc:'#8f3a05',i:'<path d="M12 3a6 6 0 0 1 4 10.5V16H8v-2.5A6 6 0 0 1 12 3zM9 19h6M10 21h4"/>',
 e:"Parapluie|Brosse à dents|Télécommande|Lunettes|Trampoline|Réveil|Fourchette|Valise|Ciseaux|Bougie|Ballon|Oreiller|Trottinette|Chaussette|Miroir|Doudou",
 a:"Grille-pain|Aspirateur|Ventilateur|Sèche-cheveux|Casque audio|Tire-bouchon|Boussole|Échelle|Cadenas|Ampoule|Arrosoir|Agrafeuse|Hamac|Sablier|Télescope",
 d:"Presse-agrumes|Cafetière italienne|Mètre ruban|Perceuse|Fer à repasser|Pince à épiler|Thermos|Ouvre-boîte|Chausse-pied|Machine à coudre|Tournevis|Disjoncteur"},
-{id:'monde',n:'Le monde',c:'#ff4f7b',d:'#8f1239',i:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+{id:'monde',n:'Le monde',c:'#ff4f7b',dc:'#8f1239',i:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
 e:"Paris|Tour Eiffel|Pyramides|Pôle Nord|Japon|Italie|Chine|Afrique|Australie|Brésil|Égypte|Canada|La mer|La montagne",
 a:"Tokyo|New York|Venise|Londres|Maroc|Islande|Mexique|Inde|Grèce|Hawaï|Sahara|Statue de la Liberté|Grande Muraille|Amazonie|Las Vegas|Rome",
 d:"Machu Picchu|Kilimandjaro|Taj Mahal|Mont-Saint-Michel|Grand Canyon|Saint-Pétersbourg|Dubaï|Patagonie|Angkor|Pétra|Bora-Bora|Laponie|Tombouctou|Himalaya"},
-{id:'sport',n:'Sport',c:'#e8b10f',d:'#7a5600',i:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/>',
+{id:'sport',n:'Sport',c:'#e8b10f',dc:'#7a5600',i:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/>',
 e:"Football|Tennis|Natation|Judo|Ski|Basket|Vélo|Danse|Gymnastique|Équitation|Karaté|Patinage|Trampoline",
 a:"Surf|Rugby|Boxe|Escalade|Golf|Pétanque|Badminton|Handball|Plongée|Volley|Bowling|Skateboard|Tir à l’arc|Ping-pong",
 d:"Saut à la perche|Marathon|Escrime|Voile|Biathlon|Curling|Water-polo|Aviron|Lancer du marteau|Haltérophilie|Triathlon|Bobsleigh|Yoga|Padel"},
-{id:'cuisine',n:'Miam',c:'#b45cf0',d:'#4f1780',i:'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 7 0 8v10"/>',
+{id:'cuisine',n:'Miam',c:'#b45cf0',dc:'#4f1780',i:'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 7 0 8v10"/>',
 e:"Pizza|Croissant|Crêpe|Hamburger|Spaghetti|Glace|Pop-corn|Frites|Banane|Pastèque|Chocolat chaud|Gaufre|Barbe à papa|Bonbon",
 a:"Sushi|Raclette|Couscous|Fondue|Macaron|Baguette|Tacos|Omelette|Kebab|Soupe|Moutarde|Cornichon|Éclair au chocolat|Tarte aux pommes",
 d:"Ratatouille|Paella|Camembert|Bouillabaisse|Cassoulet|Choucroute|Escargots de Bourgogne|Tartiflette|Bœuf bourguignon|Huîtres|Crème brûlée|Foie gras|Fromage qui pue"},
-{id:'mime',n:'À mimer',c:'#13b5c2',d:'#06545b',i:'<circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M12 14l-4 6M12 14l4 6M5 9l7 1 7-3"/>',
+{id:'mime',n:'À mimer',c:'#13b5c2',dc:'#06545b',i:'<circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M12 14l-4 6M12 14l4 6M5 9l7 1 7-3"/>',
 e:"Se brosser les dents|Faire du vélo|Jongler|Nager|Dormir|Pleurer|Applaudir|Sauter à la corde|Manger une glace|Faire un bonhomme de neige|Promener un chien|Faire un câlin",
 a:"Pêcher|Conduire|Danser le tango|Se maquiller|Jouer de la guitare|Ramer|Faire un selfie|Éternuer|Marcher sur la Lune|Monter à cheval|Faire du ski|Jouer du piano",
 d:"Traire une vache|Tondre la pelouse|Faire sauter une crêpe|Tricoter|Repasser une chemise|Ouvrir une bouteille de champagne|Faire un créneau|Changer une ampoule|Rater un penalty|Jouer au bowling|Monter un meuble en kit"},
-{id:'sciences',n:'Sciences',c:'#6f95ff',d:'#2a3f9c',i:'<ellipse cx="12" cy="12" rx="10" ry="3.8"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"/>',
+{id:'sciences',n:'Sciences',c:'#6f95ff',dc:'#2a3f9c',i:'<ellipse cx="12" cy="12" rx="10" ry="3.8"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"/>',
 e:"Volcan|Arc-en-ciel|Fusée|Dinosaure|Aimant|Robot|Lune|Soleil|Planète|Squelette|Tornade|Loupe",
 a:"Éclipse|Microscope|Glacier|Satellite|Cerveau|Panneau solaire|Éolienne|Comète|Tremblement de terre|Électricité|Météorite|Recyclage|Fossile|Aurore boréale|Marée",
 d:"ADN|Gravité|Trou noir|Photosynthèse|Atome|Big Bang|Vaccin|Laser|Effet de serre|Évolution|Intelligence artificielle|Pompe à chaleur"},
-{id:'annees',sec:1,n:'Années 80-90',c:'#ec4899',d:'#831843',i:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8.5" cy="12" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><path d="M8.5 12h7"/>',
+{id:'annees',sec:1,n:'Années 80-90',c:'#ec4899',dc:'#831843',i:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8.5" cy="12" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><path d="M8.5 12h7"/>',
 e:"Rubik’s Cube|Game Boy|Walkman|Cassette audio|Patins à roulettes|Tamagotchi|Polaroid|Disquette|Cabine téléphonique|Yo-yo",
 a:"Rubik’s Cube|Game Boy|Walkman|Cassette audio|Tamagotchi|Polaroid|Disquette|Cabine téléphonique|Minitel|Fax|Magnétoscope|Pin’s|Club Dorothée|Chouchou",
 d:"Minitel|Fax|Magnétoscope|Pin’s|Banane (le sac)|Club Dorothée|Bip (le pager)|Top 50|Aérobic|Mulet (la coiffure)|Walkman|Rubik’s Cube|Cassette audio|Tamagotchi"},
-{id:'fous',sec:1,n:'Défis fous',c:'#f43f5e',d:'#7f1d1d',i:'<circle cx="12" cy="12" r="9"/><path d="M8 9h.01M16 9h.01M7 14c2 3 8 3 10 0"/>',
+{id:'fous',sec:1,n:'Défis fous',c:'#f43f5e',dc:'#7f1d1d',i:'<circle cx="12" cy="12" r="9"/><path d="M8 9h.01M16 9h.01M7 14c2 3 8 3 10 0"/>',
 e:"Un dinosaure qui fait du ski|Un chat qui joue du violon|Un pingouin en vacances|Une poule qui pond un œuf d’or|Un fantôme qui a peur du noir|Un ours qui fait du yoga|Une girafe dans un ascenseur|Un robot qui danse|Un singe qui mange des spaghettis|Un éléphant sur un trampoline",
 a:"Un astronaute qui a le hoquet|Un zombie au supermarché|Un pirate qui a le mal de mer|Un serveur qui fait tomber son plateau|Un influenceur qui rate son selfie|Un prof qui s’endort|Un gardien de but qui a peur du ballon|Un vampire chez le dentiste|Une star du rock sans voix|Un chevalier qui perd son armure",
 d:"Un plombier dans un sous-marin|Un DJ à un enterrement de vie de garçon|Un comptable qui gagne au loto|Un chef étoilé qui rate une omelette|Un agent secret qui éternue|Un sumo en tutu|Un collègue qui a oublié de couper son micro|Un parent qui monte un meuble en kit|Un touriste perdu dans le métro|Un mime coincé dans une boîte"},
-{id:'concepts',sec:2,n:'Concepts impossibles',c:'#fbbf24',d:'#78350f',i:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4"/>',
+{id:'concepts',sec:2,n:'Concepts impossibles',c:'#fbbf24',dc:'#78350f',i:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4"/>',
 e:"Le vent|Un rêve|La peur|Le silence|Un écho|L’ombre|La chance|Un câlin|Le hoquet|La gourmandise",
 a:"La nostalgie|Le déjà-vu|L’ironie|Le vertige|Un fou rire|La jalousie|Le hasard|La procrastination|L’infini|Un courant d’air|La gêne|Le suspense",
 d:"La sérendipité|L’hésitation|Le temps qui passe|La mauvaise foi|Le lundi matin|La crise de la quarantaine|Un dilemme|L’ennui|La flemme|L’esprit de l’escalier|Le syndrome de l’imposteur"},
-{id:'mix',n:'Tout mélangé',c:'#f4c24d',d:'#8a5a08',i:'<path d="M12 2.8l2.7 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.7 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/>',e:'',a:'',d:''}];
+{id:'mix',n:'Tout mélangé',c:'#f4c24d',dc:'#8a5a08',i:'<path d="M12 2.8l2.7 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.7 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/>',e:'',a:'',d:''}];
 const AGES={e:{n:'Enfants',s:'6 – 10 ans',t:['e']},a:{n:'Ados',s:'11 – 16 ans',t:['e','a']},d:{n:'Adultes',s:'16 ans et +',t:['a','d']}};
 const split=s=>s?s.split('|'):[];
 DECKS.forEach(dk=>{dk.T={e:split(dk.e),a:split(dk.a),d:split(dk.d)}});
@@ -305,7 +305,7 @@ let deckId=store.get('slf_deck','animaux'),dur=store.get('slf_dur',60),age=store
 function renderHome(){
 $('#ages').innerHTML=Object.entries(AGES).map(([k,v])=>`<button data-a="${k}" aria-pressed="${k===age}">${v.n}<small>${v.s}</small></button>`).join('');
 if(wordsFor(DECKS.find(x=>x.id===deckId),age).length<8)deckId='mix';
-$('#decks').innerHTML=visible().map(dk=>{const n=wordsFor(dk,age).length,off=n<8;return `<button class="dk" data-id="${dk.id}" aria-pressed="${dk.id===deckId}" ${off?'disabled':''} style="--c:${dk.c};--d:${dk.d}"><svg viewBox="0 0 24 24">${dk.i}</svg>${dk.n}<small>${off?'dès 11 ans':n+' mots'}</small></button>`}).join('');
+$('#decks').innerHTML=visible().map(dk=>{const n=wordsFor(dk,age).length,off=n<8;return `<button class="dk" data-id="${dk.id}" aria-pressed="${dk.id===deckId}" ${off?'disabled':''} style="--c:${dk.c};--d:${dk.dc}"><svg viewBox="0 0 24 24">${dk.i}</svg>${dk.n}<small>${off?'dès 11 ans':n+' mots'}</small></button>`}).join('');
 $('#dur').innerHTML=(UNL>=1?[30,60,90,120]:[60,90,120]).map(s=>`<button data-s="${s}" aria-pressed="${s===dur}">${s===30?'Turbo 30 s':s+' s'}</button>`).join('');$('#dur').style.gridTemplateColumns=`repeat(${UNL>=1?4:3},minmax(0,1fr))`;renderProg();
 const b=store.get('slf_best',{}),dk=DECKS.find(x=>x.id===deckId),key=deckId+'_'+age;$('#best').textContent=b[key]?`Record « ${dk.n} » (${AGES[age].n}) : ${b[key]} mots`:`Pas encore de record pour « ${dk.n} » (${AGES[age].n})`}
 $('#ages').onclick=e=>{const b=e.target.closest('button');if(!b)return;age=b.dataset.a;store.set('slf_age',age);unlock();SND.pop();renderHome()};
@@ -347,7 +347,7 @@ function leaveStage(){st.classList.remove('on');try{wake&&wake.release()}catch(e
 async function start(){unlock();
 try{if(window.DeviceMotionEvent&&typeof DeviceMotionEvent.requestPermission==='function')await DeviceMotionEvent.requestPermission()}catch(e){}
 const d=DECKS.find(x=>x.id===deckId);d.list=wordsFor(d,age);G.deck=d;G.words=shuffle(d.list.slice());G.i=0;G.res=[];
-st.style.setProperty('--c',d.c);st.style.setProperty('--d',d.d);st.classList.add('on');st.classList.toggle('tap',!sensor);
+st.style.setProperty('--c',d.c);st.style.setProperty('--d',d.dc);st.classList.add('on');st.classList.toggle('tap',!sensor);
 $('#pts').hidden=true;$('#timer').hidden=true;inner.className='inner';
 await enterStage();G.phase='ready';G.neutralSince=0;
 center.innerHTML=`<div class="word in">${sensor?'Sur le front !':'Prêt ?'}</div><div class="sub">${sensor?'Pose le téléphone sur ton front, écran vers tes amis. Ça démarre tout seul.':'Pose le téléphone sur ton front et touche l’écran pour démarrer.'}</div>`}
