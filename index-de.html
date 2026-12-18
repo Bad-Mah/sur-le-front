@@ -34,6 +34,9 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <!--fitfix--><meta property="og:type" content="website"><meta property="og:title" content="Sur le front !"><meta property="og:description" content="Handy an die Stirn, deine Freunde lassen dich das Wort raten."><meta property="og:url" content="https://bad-mah.github.io/sur-le-front/index-de.html"><meta property="og:image" content="https://bad-mah.github.io/sur-le-front/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Handy an die Stirn, deine Freunde lassen dich das Wort raten."><style id="fitfix">
+
+.tvbtn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:45;width:38px;height:46px;border:0;border-radius:14px 0 0 14px;background:rgba(0,0,0,.45);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.tvbtn:active{transform:translateY(-50%) scale(.92)}
 html{overflow-x:hidden}body{overflow-x:clip!important;max-width:100%}
 .hubl{display:inline-flex;align-items:center;gap:4px;font:800 12px/1 system-ui,sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.28);border-radius:999px;padding:8px 10px;margin-right:6px;opacity:.85}
 </style>
@@ -432,6 +435,20 @@ function show(id){document.querySelectorAll('.scr').forEach(s=>s.classList.toggl
   if(document.querySelector('#surp.on'))return;
   if(document.querySelector('#end.on')){document.querySelector('#back').click();return}}};
 
+
+(function(){
+ return;
+ const L=(document.documentElement.lang||'fr').slice(0,2);
+ const lab={fr:['Passer en paysage (télé)','Revenir en portrait'],en:['Switch to landscape (TV)','Back to portrait'],de:['Querformat (TV)','Zurück ins Hochformat'],ar:['الوضع الأفقي (تلفاز)','العودة إلى الوضع العمودي']}[L]||['Paysage','Portrait'];
+ const b=document.createElement('button');b.className='tvbtn';document.body.appendChild(b);
+ const land=()=>matchMedia('(orientation:landscape)').matches;
+ const upd=()=>{b.textContent=land()?'📱':'📺';b.setAttribute('aria-label',land()?lab[1]:lab[0]);b.title=b.getAttribute('aria-label')};
+ b.onclick=async()=>{try{
+   if(!land()){if(!document.fullscreenElement)await document.documentElement.requestFullscreen({navigationUI:'hide'});await screen.orientation.lock('landscape')}
+   else{try{await screen.orientation.lock('portrait')}catch(e){}try{screen.orientation.unlock()}catch(e){}if(document.fullscreenElement)await document.exitFullscreen()}
+  }catch(e){}setTimeout(upd,400)};
+ addEventListener('resize',upd);document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){try{screen.orientation.unlock()}catch(e){}}setTimeout(upd,300)});upd();
+})();
 (function(){
  const L=(document.documentElement.lang||'fr').slice(0,2);
  const T={fr:'Quitter la partie en cours ?',en:'Quit the current game?',de:'Laufendes Spiel verlassen?',ar:'هل تريد مغادرة اللعبة الجارية؟'};
